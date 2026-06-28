@@ -1,0 +1,11 @@
+C:\Users\Pharmacy\auth-service\src\main\java\com\medicare\auth\dto\AuthResponse.java
+C:\Users\Pharmacy\auth-service\src\main\java\com\medicare\auth\dto\RegisterRequest.java
+C:\Users\Pharmacy\auth-service\src\main\java\com\medicare\auth\config\SecurityConfig.java
+C:\Users\Pharmacy\auth-service\src\main\java\com\medicare\auth\entity\User.java
+C:\Users\Pharmacy\auth-service\src\main\java\com\medicare\auth\controller\AuthController.java
+C:\Users\Pharmacy\auth-service\src\main\java\com\medicare\auth\dto\AuthRequest.java
+C:\Users\Pharmacy\auth-service\src\main\java\com\medicare\auth\service\AuthService.java
+C:\Users\Pharmacy\auth-service\src\main\java\com\medicare\auth\AuthServiceApplication.java
+C:\Users\Pharmacy\auth-service\src\main\java\com\medicare\auth\dto\UserProfileDto.java
+C:\Users\Pharmacy\auth-service\src\main\java\com\medicare\auth\repository\UserRepository.java
+C:\Users\Pharmacy\auth-service\src\main\java\com\medicare\auth\client\UserClient.java

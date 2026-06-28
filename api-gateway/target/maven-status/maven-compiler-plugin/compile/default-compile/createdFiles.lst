@@ -1,0 +1,3 @@
+com\medicare\gateway\config\JwtUtils.class
+com\medicare\gateway\ApiGatewayApplication.class
+com\medicare\gateway\filter\AuthenticationFilter.class

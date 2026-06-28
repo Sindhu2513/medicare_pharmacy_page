@@ -1,0 +1,15 @@
+com\medicare\auth\client\UserClient.class
+com\medicare\auth\controller\AuthController.class
+com\medicare\auth\dto\RegisterRequest.class
+com\medicare\auth\dto\UserProfileDto.class
+com\medicare\auth\entity\User.class
+com\medicare\auth\entity\User$UserBuilder.class
+com\medicare\auth\service\AuthService.class
+com\medicare\auth\dto\AuthRequest.class
+com\medicare\auth\dto\UserProfileDto$UserProfileDtoBuilder.class
+com\medicare\auth\dto\RegisterRequest$RegisterRequestBuilder.class
+com\medicare\auth\config\SecurityConfig.class
+com\medicare\auth\repository\UserRepository.class
+com\medicare\auth\dto\AuthResponse.class
+com\medicare\auth\dto\AuthResponse$AuthResponseBuilder.class
+com\medicare\auth\AuthServiceApplication.class

@@ -1,0 +1,12 @@
+C:\Users\Pharmacy\inventory-service\src\main\java\com\medicare\inventory\entity\StockTransaction.java
+C:\Users\Pharmacy\inventory-service\src\main\java\com\medicare\inventory\controller\InventoryController.java
+C:\Users\Pharmacy\inventory-service\src\main\java\com\medicare\inventory\dto\OrderItemDto.java
+C:\Users\Pharmacy\inventory-service\src\main\java\com\medicare\inventory\repository\StockTransactionRepository.java
+C:\Users\Pharmacy\inventory-service\src\main\java\com\medicare\inventory\dto\InventoryDto.java
+C:\Users\Pharmacy\inventory-service\src\main\java\com\medicare\inventory\dto\OrderPlacedEvent.java
+C:\Users\Pharmacy\inventory-service\src\main\java\com\medicare\inventory\entity\Inventory.java
+C:\Users\Pharmacy\inventory-service\src\main\java\com\medicare\inventory\repository\InventoryRepository.java
+C:\Users\Pharmacy\inventory-service\src\main\java\com\medicare\inventory\consumer\InventoryConsumer.java
+C:\Users\Pharmacy\inventory-service\src\main\java\com\medicare\inventory\dto\StockUpdateDto.java
+C:\Users\Pharmacy\inventory-service\src\main\java\com\medicare\inventory\service\InventoryService.java
+C:\Users\Pharmacy\inventory-service\src\main\java\com\medicare\inventory\InventoryServiceApplication.java

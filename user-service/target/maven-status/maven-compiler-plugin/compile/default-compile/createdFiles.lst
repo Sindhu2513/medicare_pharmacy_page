@@ -1,0 +1,8 @@
+com\medicare\user\controller\UserProfileController.class
+com\medicare\user\dto\UserProfileDto.class
+com\medicare\user\repository\UserProfileRepository.class
+com\medicare\user\entity\UserProfile.class
+com\medicare\user\dto\UserProfileDto$UserProfileDtoBuilder.class
+com\medicare\user\entity\UserProfile$UserProfileBuilder.class
+com\medicare\user\service\UserProfileService.class
+com\medicare\user\UserServiceApplication.class
